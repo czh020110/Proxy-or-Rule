@@ -282,3 +282,4 @@ payload:
   - DOMAIN-SUFFIX,argotunnel.com
   - DOMAIN-SUFFIX,aws.amazon.com
   - IP-CIDR,13.239.117.73/32,no-resolve
+  - DOMAIN,image-proxy.czhygmx.work
